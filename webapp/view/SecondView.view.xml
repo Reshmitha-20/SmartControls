@@ -1,0 +1,22 @@
+<mvc:View  controllerName="smartcontrolsapp.controller.SecondView"
+    xmlns:mvc="sap.ui.core.mvc" xmlns:smartform="sap.ui.comp.smartform" xmlns:smartfield="sap.ui.comp.smartfield"
+    xmlns="sap.m">
+    <Page id="page" title="{i18n>Information}">
+    <content>
+        <smartform:SmartForm id="smartformId"  >
+          <smartform:Group id="smartgroupId">
+           <smartform:GroupElement>
+             <smartfield:SmartField textLabel="Customer ID"  value="{CustomerID}" ></smartfield:SmartField>
+           </smartform:GroupElement>
+             <smartform:GroupElement>
+             <smartfield:SmartField textLabel="Company Name" value="{CompanyName}"></smartfield:SmartField>
+           </smartform:GroupElement>
+             <smartform:GroupElement>
+             <smartfield:SmartField textLabel="Contact Name" value="{ContactName}"></smartfield:SmartField>
+           </smartform:GroupElement>
+          </smartform:Group>
+        </smartform:SmartForm>
+    </content>
+    <Button text="Delete" press="onDelete"/>
+    </Page>
+</mvc:View>

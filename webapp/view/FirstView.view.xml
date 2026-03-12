@@ -1,0 +1,22 @@
+<mvc:View  controllerName="smartcontrolsapp.controller.FirstView"
+    xmlns:mvc="sap.ui.core.mvc" xmlns:smartfilterbar="sap.ui.comp.smartfilterbar" xmlns:smarttable="sap.ui.comp.smarttable"
+    xmlns="sap.m">
+    <Page id="page" title="{i18n>title}">
+    <content>
+         <smartfilterbar:SmartFilterBar id="idsmartfilterbar" entitySet="Customers">
+           <smartfilterbar:controlConfiguration>
+           <smartfilterbar:ControlConfiguration id="customerid" visibleInAdvancedArea="true" label="Customer ID" key="CustomerID"></smartfilterbar:ControlConfiguration>
+           <smartfilterbar:ControlConfiguration id="companynameid" visibleInAdvancedArea="true" label="Company Name" key="CompanyName"></smartfilterbar:ControlConfiguration>
+           
+           </smartfilterbar:controlConfiguration>
+         
+         </smartfilterbar:SmartFilterBar>
+         <smarttable:SmartTable id="idsmarttable" 
+         smartFilterId="idsmartfilterbar" entitySet="Customers" enableAutoBinding="true" 
+         tableType="ResponsiveTable" initiallyVisibleFields="CustomerID,CompanyName">
+         <Table id="idResponsiveTable" selectionChange="handleselectionchange" 
+         mode="SingleSelectMaster" ></Table>
+         </smarttable:SmartTable>
+    </content>
+    </Page>
+</mvc:View>
